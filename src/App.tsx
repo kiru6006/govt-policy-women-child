@@ -34,7 +34,7 @@ import { HelpPage } from '@/features/help/HelpPage';
 
 export function App() {
   return (
-    <Router basename="/women-child-protection-agent">
+    <Router basename={import.meta.env.BASE_URL}>
       <AppLayout>
         <Routes>
           <Route path="/" element={<HomePage />} />

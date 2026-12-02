@@ -11,6 +11,7 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
 
 if (typeof window !== 'undefined' && 'serviceWorker' in navigator && import.meta.env.PROD) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/women-child-protection-agent/sw.js').catch(() => {});
+    const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+    navigator.serviceWorker.register(`${base}sw.js`).catch(() => {});
   });
 }
